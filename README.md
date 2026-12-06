@@ -4,7 +4,9 @@
 
 **Your files. Your privacy. Your control.**
 
-[فارسی](#فارسی) · [English](#english) · [Download APK / دانلود](./FolderLock-1.3.apk)
+[فارسی](#فارسی) · [English](#english) · [Download APK / دانلود](./FolderLock-1.3.apk) · [Version notes / توضیحات نسخه](./RELEASE-NOTES.md)
+
+> If the APK link is not available yet, the binary is still awaiting upload. | اگر لینک دانلود هنوز فعال نیست، فایل APK هنوز بارگذاری نشده است.
 
 ## فارسی
 
