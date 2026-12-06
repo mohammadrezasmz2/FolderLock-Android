@@ -20,6 +20,8 @@ android, apk, folder-lock, file-encryption, privacy, aes, file-manager, persian,
 
 نسخه اندروید را از گیت‌هاب دریافت کن و اگر مفید بود، با یک ⭐ از پروژه حمایت کن!
 
+https://github.com/mohammadrezasmz2/FolderLock-Android
+
 #قفل_پوشه #اندروید #حریم_خصوصی #FolderLock
 
 ## English — social media
@@ -31,5 +33,7 @@ Meet FolderLock 1.3 — a lightweight Android folder locker built for managing p
 ⚡ ~81 KiB | 💾 SD card support | ⏱ Timed re-locking | 🇮🇷 Persian UI
 
 Download the Android APK on GitHub and give the project a ⭐ if you find it useful!
+
+https://github.com/mohammadrezasmz2/FolderLock-Android
 
 #Android #FolderLock #Privacy #FileEncryption #GitHub
