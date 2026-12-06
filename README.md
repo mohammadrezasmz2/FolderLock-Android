@@ -4,9 +4,9 @@
 
 **Your files. Your privacy. Your control.**
 
-[فارسی](#فارسی) · [English](#english) · [Download APK / دانلود](./FolderLock-1.3.apk) · [Version notes / توضیحات نسخه](./RELEASE-NOTES.md)
+[فارسی](#فارسی) · [English](#english) · [Check APK availability / وضعیت دانلود](https://github.com/mohammadrezasmz2/FolderLock-Android/releases) · [Version notes / توضیحات نسخه](./RELEASE-NOTES.md)
 
-> If the APK link is not available yet, the binary is still awaiting upload. | اگر لینک دانلود هنوز فعال نیست، فایل APK هنوز بارگذاری نشده است.
+> The APK is not currently present at the documented repository path. Check Releases for availability before attempting installation. | فایل APK در مسیر اعلام‌شده در مخزن موجود نیست؛ پیش از نصب، وضعیت انتشار را در Releases بررسی کنید.
 
 ## فارسی
 
@@ -28,7 +28,7 @@
 
 ### دانلود و نصب
 
-1. [دانلود FolderLock 1.3](./FolderLock-1.3.apk)
+1. [بررسی انتشار FolderLock 1.3](https://github.com/mohammadrezasmz2/FolderLock-Android/releases)؛ فقط پس از انتشار APK آن را دریافت کنید.
 2. APK را در اندروید باز کنید و در صورت نیاز اجازه نصب از همان منبع را بدهید.
 3. رمز عبور قوی و منحصربه‌فرد بسازید و مجوز دسترسی به فایل‌ها را برای مدیریت پوشه‌ها اعطا کنید.
 4. ابتدا با نسخه پشتیبان چند فایل غیرضروری عملکرد قفل و باز کردن را آزمایش کنید.
@@ -59,7 +59,7 @@
 
 ### Download and install
 
-1. [Download FolderLock 1.3 APK](./FolderLock-1.3.apk).
+1. Check [GitHub Releases](https://github.com/mohammadrezasmz2/FolderLock-Android/releases) for FolderLock 1.3. Download the APK only once it is available.
 2. Open the APK on Android and allow installation from the source if prompted.
 3. Create a strong, unique password and grant the file access required to manage selected folders.
 4. Test locking and unlocking on backed-up, non-essential files first.
@@ -80,3 +80,10 @@ If you find FolderLock useful, give this repository a ⭐ Star and share it with
 | SHA-256 | `a7bc1c83d9208c4ccaeac7fd0ac43495437d5cb4166e364236dcd1ec7db6571f` |
 
 Feature descriptions are based on static inspection of the supplied APK, not an independent security audit. No open-source license is asserted.
+
+## Related projects
+
+- [MultiVideoPro](https://github.com/mohammadrezasmz2/MultiVideoPro) — Android player for comparing up to four local videos.
+- [QR-Clip](https://github.com/mohammadrezasmz2/QR-Clip) — Offline QR text transfer from desktop to phone.
+
+[Browse all projects](https://github.com/mohammadrezasmz2?tab=repositories)
