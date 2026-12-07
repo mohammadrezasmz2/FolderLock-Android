@@ -1,12 +1,16 @@
-# 🔐 FolderLock for Android | قفل پوشه
+# 🔐 FolderLock — Android Folder Locker & File Encryption | قفل پوشه
 
 ![Version](https://img.shields.io/badge/version-1.3-blue) ![Android](https://img.shields.io/badge/Android-8.0%2B-green) ![APK](https://img.shields.io/badge/APK-81%20KiB-orange) ![Language](https://img.shields.io/badge/UI-Persian-purple)
 
 **Your files. Your privacy. Your control.**
 
-[فارسی](#فارسی) · [English](#english) · [Check APK availability / وضعیت دانلود](https://github.com/mohammadrezasmz2/FolderLock-Android/releases) · [Version notes / توضیحات نسخه](./RELEASE-NOTES.md)
+[فارسی](#فارسی) · [English](#english) · [Release notes on GitHub](https://github.com/mohammadrezasmz2/FolderLock-Android/releases/tag/v1.3) · [Version notes / توضیحات نسخه](./RELEASE-NOTES.md)
 
-> The APK is not currently present at the documented repository path. Check Releases for availability before attempting installation. | فایل APK در مسیر اعلام‌شده در مخزن موجود نیست؛ پیش از نصب، وضعیت انتشار را در Releases بررسی کنید.
+[![Download FolderLock 1.3 APK for Android](https://img.shields.io/badge/Download-Android%20APK%20v1.3-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mohammadrezasmz2/FolderLock-Android/releases/download/v1.3/FolderLock-1.3.apk)
+
+**[Download APK / دانلود مستقیم](https://github.com/mohammadrezasmz2/FolderLock-Android/releases/download/v1.3/FolderLock-1.3.apk)** · [Release details](https://github.com/mohammadrezasmz2/FolderLock-Android/releases/tag/v1.3) · 80.6 KiB · Android 8+
+
+> Published as a pre-release; independent security and runtime testing has not been completed. Back up files before use. | این نسخه آزمایشی است؛ پیش از استفاده از فایل‌های مهم، پشتیبان تهیه کنید.
 
 ## فارسی
 
@@ -28,7 +32,7 @@
 
 ### دانلود و نصب
 
-1. [بررسی انتشار FolderLock 1.3](https://github.com/mohammadrezasmz2/FolderLock-Android/releases)؛ فقط پس از انتشار APK آن را دریافت کنید.
+1. [دانلود مستقیم FolderLock 1.3 APK](https://github.com/mohammadrezasmz2/FolderLock-Android/releases/download/v1.3/FolderLock-1.3.apk).
 2. APK را در اندروید باز کنید و در صورت نیاز اجازه نصب از همان منبع را بدهید.
 3. رمز عبور قوی و منحصربه‌فرد بسازید و مجوز دسترسی به فایل‌ها را برای مدیریت پوشه‌ها اعطا کنید.
 4. ابتدا با نسخه پشتیبان چند فایل غیرضروری عملکرد قفل و باز کردن را آزمایش کنید.
@@ -59,7 +63,7 @@
 
 ### Download and install
 
-1. Check [GitHub Releases](https://github.com/mohammadrezasmz2/FolderLock-Android/releases) for FolderLock 1.3. Download the APK only once it is available.
+1. [Download FolderLock 1.3 APK](https://github.com/mohammadrezasmz2/FolderLock-Android/releases/download/v1.3/FolderLock-1.3.apk) from the published [pre-release](https://github.com/mohammadrezasmz2/FolderLock-Android/releases/tag/v1.3).
 2. Open the APK on Android and allow installation from the source if prompted.
 3. Create a strong, unique password and grant the file access required to manage selected folders.
 4. Test locking and unlocking on backed-up, non-essential files first.
